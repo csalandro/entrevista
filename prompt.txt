@@ -1,0 +1,4 @@
+Create an enum with following instructions:
+	- Name must be Category
+	- The categories are: Computer, Data, Food, Electronics
+	- Add a comment in the file with this text: "Added by AI"
